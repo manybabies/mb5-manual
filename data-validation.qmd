@@ -42,6 +42,12 @@ Once you have your participant and trial data files ready to go, run them throug
 
 ## Uploading validated pilot data {#pilot-upload}
 
-**Please submit your lab's validated pilot data using the** {{< var link.greenlight >}}**.**
+Please submit your lab's validated pilot data using the {{< var link.greenlight >}}.
+
+::: {.callout-note title="form"}
+### {{< var link.greenlight >}}
+
+> Naming convention: `mb5_labID_pilot-participant-data.pdf`; `mb5_labID_pilot-trial-data.pdf`
 
 Please ensure that all uploaded materials are clearly labeled in the filename with your LabID (e.g. `mb5_babylabPrinceton_pilot-participant-data.csv`; `mb5_babylabPrinceton_pilot-trial-data.csv`). Check the list of {{< var link.labids >}} to confirm your lab's unique LabID before uploading.
+:::

@@ -57,8 +57,8 @@ $boxes: (
 	'code'                   var(--base0)   $fa-var-code,
 	'email'                  var(--magenta)   $fa-var-envelope,
 	'note'                   var(--cyan)    $fa-var-pencil,
-	'discussion questions'   var(--yellow)  $fa-var-comments,
-	'readings'               var(--green) $fa-var-book,
+	'form'                   var(--green)  $fa-var-pen-to-square,
+	'readings'               var(--yellow) $fa-var-book,
 );
 
 @each $name, $color, $icon in $boxes {

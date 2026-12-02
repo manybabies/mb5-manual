@@ -39,6 +39,14 @@ Translations/adaptations of the MB5 Object Experience Questionnaire will be avai
 
 ## Uploading the Object Experience Questionnaire
 
-**If you make ANY changes to the provided template, please upload a blank copy of the Object Experience Questionnaire your lab will be using** via the {{< var link.greenlight >}}. *(If you do not upload a version of the questionnaire, we will assume you are using `mb5_obj-exp-questionnaire_english`)*.
+All labs must upload a blank copy of the Demographics Questionnaire they will be using for MB5 via the MB5 Green-Lighting Form *(even if you are using the provided template with no modifications!)*.
+
+::: {.callout-note title="form"}
+### {{< var link.greenlight >}}
+
+> Naming convention: `mb5_labID_obj-exp-questionnaire.pdf`
 
 Please ensure that all uploaded materials are clearly labeled in the filename with your LabID (e.g. `mb5_babylabPrinceton_obj-exp-questionnaire.pdf`). Check the list of {{< var link.labids >}} to confirm your lab's unique LabID before uploading.
+:::
+
+
