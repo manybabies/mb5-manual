@@ -37,7 +37,7 @@ Labs using eye trackers are asked to provide **raw gaze data** for all participa
 Once you have your participant and trial data files ready to go, run them through the **ManyBabies Data Validator**. (Refer to the manual linked on the validator page for complete instructions).
 
 ::: {.callout-note title="resource"}
-{{< var link.validator >}}
+### {{< var link.validator >}}
 :::
 
 ## Uploading validated pilot data {#pilot-upload}
