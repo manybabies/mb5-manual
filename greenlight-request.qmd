@@ -26,7 +26,7 @@ We may have questions for you (e.g., things we noticed in your walkthrough video
 
 > Once you have submitted required materials and filled out the Pre-Test form, your lab's status on the {{< var link.tracker >}} will be updated to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code> and `All Green-Lighting materials submitted` will say `YES`.^[Form responses are moderated, so it might take a day or two for your lab's status to be updated.]
 
-> **If your lab's status is NOT <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code>, then we are not reviewing your materials!** If you believe you have completed the steps above but your status does not update to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code>, please {{< var email.emailus >}}.
+> **If your lab's status is NOT <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code>, then we are not reviewing your materials!** If you believe you have completed the steps above but your status does not update to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code> within a day or two, please {{< var email.emailus >}}.
 
 :::
 
