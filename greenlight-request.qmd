@@ -13,7 +13,7 @@ As a reminder, **TO GET A "GREEN-LIGHT" FOR DATA COLLECTION** your lab needs to:
 
 ## Request official Green-Light
 
-Complete the MB5 Pre-Test form to let us know that you are ready for "Green-Lighting." Fill out the form only when you have confirmed that you have submitted the required materials listed above. 
+Complete the MB5 Pre-Test form to let us know that you are ready for "Green-Lighting." Fill out the form only when you have confirmed that you have uploaded the required materials listed above. 
 
 ::: {.callout-note title="resource"}
 ### {{< var link.pretest >}}
