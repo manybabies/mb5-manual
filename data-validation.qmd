@@ -4,15 +4,14 @@ In order to confirm that all labs have implemented the experiment correctly and 
 
 [^data-validation-1]: This data can be generated in any way you'd like: the "participant(s)" can be a real (consented) baby, a research assistant, the lab PI, your mom, a local celebrity, etc. It just can't be data that will be included in the final analysis!
 
-
 ## ALL LABS
 
-All labs, regardless of data collection apparatus or procedure, will need to upload the following files: 
+All labs, regardless of data collection apparatus or procedure, will need to upload the following files:
 
 -   `Participant Data` file
 -   `Trial Data` file
 
-The templates for each file, along with the MB5 Data Dictionary, are available at the link below: 
+The templates for each file, along with the MB5 Data Dictionary, are available at the link below:
 
 ::: {.callout-note title="resource"}
 ### [MB5 Data Dictionary and Templates](#sec-datatemplates)
@@ -22,29 +21,31 @@ The templates for each file, along with the MB5 Data Dictionary, are available a
 
 ## <i class="fas fa-video"></i> Labs NOT using Eye Trackers
 
-In order to fill out the `Trial Data` template, labs not using eye trackers will need to manually code looking time for a pilot participant. As a reminder, the pilot participant can be anyone^[see previous note], it does not need to be a baby! 
+In order to fill out the `Trial Data` template, labs not using eye trackers will need to manually code looking time for a pilot participant. As a reminder, the pilot participant can be anyone[^data-validation-2], it does not need to be a baby!
+
+[^data-validation-2]: see previous note
 
 ::: {.callout-note title="resource"}
 ### [Offline coding instructions and resources](#sec-offlinecoding)
 :::
 
-
 In addition to the `Participant Data` and `Trial Data` files listed above, labs are also asked to submit:
 
-* a **raw output file** from PsychoPy (or whatever stimulus-presentation software your lab uses). This file should include stimulus and timing info for trials and key presses.
-* a **raw output file** from ELAN (or whatever offline-coding softare your lab uses). This file should contain timing info for looks to the stimuli.
+-   a **raw output file** from PsychoPy (or whatever stimulus-presentation software your lab uses). This file should include stimulus and timing info for trials and key presses.
+-   a **raw output file** from ELAN (or whatever offline-coding softare your lab uses). This file should contain timing info for looks to the stimuli.
 
 ## <i class="fas fa-crosshairs"></i> Labs using Eye Trackers
 
 In addition to the `Participant Data` and `Trial Data` files listed above, labs are also asked to submit:
 
-* a **raw gaze data file**. This file (or files) should consist of 1 row per sampling period, with each row marked by `participant_id`, `trial_num`, and sample-level variables including `x_gaze`, `y_gaze`, and `pupil_diameter`.^[Your eye tracker might use different variable names, but it is important that this information is all captured/reported in some way!]
+-   a **raw gaze data file**. This file (or files) should consist of 1 row per sampling period, with each row marked by `participant_id`, `trial_num`, and sample-level variables including `x_gaze`, `y_gaze`, and `pupil_diameter`.[^data-validation-3]
 
-------------------------------------------------------------------------
+[^data-validation-3]: Your eye tracker might use different variable names, but it is important that this information is all captured/reported in some way!
+
 
 ## Validate your pilot data
 
-Once you have your pilot `Participant Data` and `Trial Data` files ready to go, run them through the **ManyBabies Data Validator**. 
+Once you have your pilot `Participant Data` and `Trial Data` files ready to go, run them through the **ManyBabies Data Validator**.
 
 The validator checks data files against our templates to ensure that all required variables are present and that data is in the expected format (e.g., integer, numeric, string) and response range. Examples:
 
@@ -52,7 +53,6 @@ The validator checks data files against our templates to ensure that all require
 -   `participant_age_days` should contain an integer between 90 and 455
 -   `preterm` should match one of the options in the set {'preterm', 'not_preterm'}
 -   `test_1_looking_time_novel` should be an integer between 0 and 5000 (looking time in ms)
-
 
 ::: {.callout-note title="resource"}
 ### {{< var link.validator >}}
