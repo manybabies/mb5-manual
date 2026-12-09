@@ -43,7 +43,7 @@ In addition to the `Participant Data` and `Trial Data` files listed above, labs 
 [^data-validation-3]: Your eye tracker might use different variable names, but it is important that this information is all captured/reported in some way!
 
 
-## Validate your pilot data
+## <i class="fas fa-circle-check"></i> Validate your pilot data
 
 Once you have your pilot `Participant Data` and `Trial Data` files ready to go, run them through the **ManyBabies Data Validator**.
 

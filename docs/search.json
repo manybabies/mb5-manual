@@ -712,8 +712,8 @@
     "objectID": "data-validation.html#validate-your-pilot-data",
     "href": "data-validation.html#validate-your-pilot-data",
     "title": "15  Data validation",
-    "section": "15.4 Validate your pilot data",
-    "text": "15.4 Validate your pilot data\nOnce you have your pilot Participant Data and Trial Data files ready to go, run them through the ManyBabies Data Validator.\nThe validator checks data files against our templates to ensure that all required variables are present and that data is in the expected format (e.g., integer, numeric, string) and response range. Examples:\n\nlab_id should be a string that matches your lab’s entry in the MB5 Project Tracker\nparticipant_age_days should contain an integer between 90 and 455\npreterm should match one of the options in the set {‘preterm’, ‘not_preterm’}\ntest_1_looking_time_novel should be an integer between 0 and 5000 (looking time in ms)\n\n\n\n\n\n\n\nresource\n\n\n\nManyBabies Data Validator\n\nRefer to the manual linked on the validator page for complete instructions.\n\n\n\n\n\n\n\n\n\nimportant\n\n\n\n\n\n\n\n\n\nFigure 15.1: Please ensure that both files pass validation! After you upload a file to the validator, you’ll see this box in the “Validation Results” pane. The “Error Summary” should read “ No issues found.” If there are issues listed, please fix any errors and re-upload your file to the validator until no issues remain.",
+    "section": "15.4  Validate your pilot data",
+    "text": "15.4  Validate your pilot data\nOnce you have your pilot Participant Data and Trial Data files ready to go, run them through the ManyBabies Data Validator.\nThe validator checks data files against our templates to ensure that all required variables are present and that data is in the expected format (e.g., integer, numeric, string) and response range. Examples:\n\nlab_id should be a string that matches your lab’s entry in the MB5 Project Tracker\nparticipant_age_days should contain an integer between 90 and 455\npreterm should match one of the options in the set {‘preterm’, ‘not_preterm’}\ntest_1_looking_time_novel should be an integer between 0 and 5000 (looking time in ms)\n\n\n\n\n\n\n\nresource\n\n\n\nManyBabies Data Validator\n\nRefer to the manual linked on the validator page for complete instructions.\n\n\n\n\n\n\n\n\n\nimportant\n\n\n\n\n\n\n\n\n\nFigure 15.1: Please ensure that both files pass validation! After you upload a file to the validator, you’ll see this box in the “Validation Results” pane. The “Error Summary” should read “ No issues found.” If there are issues listed, please fix any errors and re-upload your file to the validator until no issues remain.",
     "crumbs": [
       "Setting up the experiment",
       "<span class='chapter-number'>15</span>  <span class='chapter-title'>Data validation</span>"
@@ -883,11 +883,11 @@
     ]
   },
   {
-    "objectID": "offline-coding.html#this-section-is-relevant-for-labs-not-using-an-eye-tracker.",
-    "href": "offline-coding.html#this-section-is-relevant-for-labs-not-using-an-eye-tracker.",
+    "objectID": "offline-coding.html#this-section-is-relevant-only-for-labs-not-using-an-eye-tracker.",
+    "href": "offline-coding.html#this-section-is-relevant-only-for-labs-not-using-an-eye-tracker.",
     "title": "20  Offline coding",
-    "section": "This section is relevant for labs NOT using an eye tracker.",
-    "text": "This section is relevant for labs NOT using an eye tracker.\n\nIf your lab is using an eye tracker to automatically detect gaze coordinates, you can skip this section.",
+    "section": " This section is relevant only for labs NOT using an eye tracker.",
+    "text": "This section is relevant only for labs NOT using an eye tracker.\n\nIf your lab is using an eye tracker to automatically detect gaze coordinates, you can skip this section.",
     "crumbs": [
       "After data collection",
       "<span class='chapter-number'>20</span>  <span class='chapter-title'>Offline coding</span>"

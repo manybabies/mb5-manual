@@ -1,7 +1,7 @@
 # Offline coding {#sec-offlinecoding}
 
 ::: {.callout-note title="important"}
-## This section is relevant for labs NOT using an eye tracker. {.unnumbered}
+## <i class="fas fa-video"></i> This section is relevant only for labs NOT using an eye tracker. {.unnumbered}
 
 > If your lab is using an eye tracker to automatically detect gaze coordinates, you can skip this section.
 :::
