@@ -6,7 +6,7 @@
 ::: {layout="[ [1,4] ]"}
 <img src="https://manybabies.org/assets/img/mb5-logo.png" width="100px"/>
 
-<br> <b>GENERAL INQUIRIES:</b> {{< var email.support >}}
+<br> <b>GENERAL INQUIRIES:</b> <i class="fas fa-envelope"></i> {{< var email.support >}}
 :::
 ::::
 
@@ -14,25 +14,25 @@
 ::: {layout="[ [1,4] ]"}
 <img src="/images/kosie.png" style="border-radius:50%;width:100px;"/>
 
-<br> **MB5 PROJECT LEAD**<br> **Jessica Kosie**: {{< var email.jessica >}}
+<br> **MB5 PROJECT LEAD**<br> **Jessica Kosie**: <i class="fas fa-envelope"></i> {{< var email.jessica >}}
 :::
 
 ::: {layout="[ [1,4] ]"}
 <img src="/images/zettersten.jpeg" style="border-radius:50%;width:100px;"/>
 
-<br> **MB5 PROJECT LEAD**<br> **Martin Zettersten**: {{< var email.martin >}}
+<br> **MB5 PROJECT LEAD**<br> **Martin Zettersten**: <i class="fas fa-envelope"></i> {{< var email.martin >}}
 :::
 
 ::: {layout="[ [1,4] ]"}
 <img src="/images/lew-williams.jpeg" style="border-radius:50%;width:100px;"/>
 
-<br> **MB5 PROJECT LEAD**<br> **Casey Lew-Williams**: {{< var email.casey >}}
+<br> **MB5 PROJECT LEAD**<br> **Casey Lew-Williams**: <i class="fas fa-envelope"></i> {{< var email.casey >}}
 :::
 
 ::: {layout="[ [1,4] ]"}
 <img src="/images/baumgartner.png" style="border-radius:50%;width:100px;"/>
 
-<br> **MB5 COORDINATOR & MB EXEC. DIR.**<br> **Heidi Baumgartner**: {{< var email.heidi >}}
+<br> **MB5 COORDINATOR & MB EXEC. DIR.**<br> **Heidi Baumgartner**: <i class="fas fa-envelope"></i> {{< var email.heidi >}}
 :::
 :::::::
 
@@ -41,7 +41,7 @@
 ::: {.callout-note title="resource"}
 ### MB5 website
 
-{{< var link.projecturl >}}
+<i class="fas fa-link"></i> {{< var link.projecturl >}}
 :::
 
 ::: {.callout-note title="resource"}
@@ -68,8 +68,8 @@ This document
 Outlines roles/responsibilities, authorship info, and other info all contributors agree to abide by *(can also be found in @sec-collaboration)*
 :::
 
-::: {.callout-note title="resource"}
-### MB5 Forms {.unnumbered}
+::: {.callout-note title="form"}
+### <i class="fas fa-pen-to-square"></i> MB5 Forms {.unnumbered}
 
 -   {{< var link.issue >}}: To report issues (e.g., with data collection, deviations from protocol, etc.) or to request support
 -   {{< var link.greenlight >}}: To upload materials required to get a "green light" for data collection (e.g., ethics approval, questionnaire, pilot data)
@@ -83,9 +83,7 @@ Outlines roles/responsibilities, authorship info, and other info all contributor
 ::: {layout="[ [1,4] ]"}
 <img src="/images/email.png" style="width:100px;"/>
 
-<b>MB5 PROJECT LISTSERV</b><br> 
-- [**SUBSCRIBE**]({{< var url.listserv >}}){target="_blank"}[^contact-info-1] <br> 
-- **POST TO THE LISTSERV:**[^contact-info-2] {{< var email.listserv >}}<br> *CAUTION: sending an email to this address will send it to everyone subscribed to the listserv; please use judiciously! To contact Project Leads, use the "General Inquiries" address above.*
+<b>MB5 PROJECT LISTSERV</b><br> - [**SUBSCRIBE**]({{< var url.listserv >}}){target="_blank"}[^contact-info-1] <br> - **POST TO THE LISTSERV:**[^contact-info-2] <i class="fas fa-envelope"></i> {{< var email.listserv >}}<br> *CAUTION: sending an email to this address will send it to everyone subscribed to the listserv; please use judiciously! To contact Project Leads, use the "General Inquiries" address above.*
 :::
 ::::
 
@@ -97,8 +95,6 @@ Outlines roles/responsibilities, authorship info, and other info all contributor
 ::: {layout="[ [1,4] ]"}
 <img src="/images/mb-slack.png" style="width:100px;"/>
 
-<b>MANYBABIES SLACK WORKSPACE</b><br>
-- <b>{{< var link.slack >}}</b><br>
-- *Join [*`#mb5-general`*](https://manybabies.slack.com/archives/C03U2J2GZ2A), [*`#mb5-data-collection`*](https://manybabies.slack.com/archives/C0AUKJ27YQG), and any other relevant channels (Click on `Add channels` in the left-hand menu)*
+<b>MANYBABIES SLACK WORKSPACE</b><br> - <b>{{< var link.slack >}}</b><br> - *Join [`#mb5-general`](https://manybabies.slack.com/archives/C03U2J2GZ2A)*, [*`#mb5-data-collection`*](https://manybabies.slack.com/archives/C0AUKJ27YQG), and any other relevant channels (Click on `Add channels` in the left-hand menu)
 :::
 ::::

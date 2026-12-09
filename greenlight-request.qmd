@@ -1,7 +1,10 @@
 # "Green-Light" request {#sec-requestgreenlight}
 
-The steps for getting a "Green-Light" to collect data are tracked by the MB5 Project Leads on the {{< var link.tracker >}}.^[If your lab does not appear in the tracker, you need to fill out the {{< var link.signup >}} to get started.] You can check the tracker to see what steps your lab has completed.^[If you have any questions or think your lab’s progress is not up-to-date, {{< var email.emailus >}}.]
+The steps for getting a "Green-Light" to collect data are tracked by the MB5 Project Leads on the {{< var link.tracker >}}.[^greenlight-request-1] You can check the tracker to see what steps your lab has completed.[^greenlight-request-2]
 
+[^greenlight-request-1]: If your lab does not appear in the tracker, you need to fill out the {{< var link.signup >}} to get started.
+
+[^greenlight-request-2]: If you have any questions or think your lab’s progress is not up-to-date, {{< var email.emailus >}}.
 
 As a reminder, **TO GET A "GREEN-LIGHT" FOR DATA COLLECTION** your lab needs to:
 
@@ -13,25 +16,26 @@ As a reminder, **TO GET A "GREEN-LIGHT" FOR DATA COLLECTION** your lab needs to:
 
 ## Request official Green-Light
 
-Complete the MB5 Pre-Test form to let us know that you are ready for "Green-Lighting." Fill out the form only when you have confirmed that you have uploaded the required materials listed above. 
+Complete the MB5 Pre-Test form to let us know that you are ready for "Green-Lighting." Fill out the form only when you have confirmed that you have uploaded the required materials listed above.
 
-::: {.callout-note title="resource"}
-### {{< var link.pretest >}}
+::: {.callout-note title="form"}
+### <i class="fas fa-pen-to-square"></i> {{< var link.pretest >}}
 :::
 
 We may have questions for you (e.g., things we noticed in your walkthrough video or pilot data). We will do our best to respond quickly, but if you don’t hear from us within a week of submitting the Pre-Test Form, please {{< var email.emailus >}}!
 
 ::: {.callout-note title="important"}
-##### **We will not review your lab's materials until all of the steps outlined in this section have been completed.**
+##### <i class="fas fa-list"></i> **We will not review your lab's materials until all of the steps outlined in this section have been completed.**
 
-> Once you have submitted required materials and filled out the Pre-Test form, your lab's status on the {{< var link.tracker >}} will be updated to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code> and `All Green-Lighting materials submitted` will say `YES`.^[Form responses are moderated, so it might take a day or two for your lab's status to be updated.]
+> Once you have submitted required materials and filled out the Pre-Test form, your lab's status on the {{< var link.tracker >}} will be updated to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code> and `All Green-Lighting materials submitted` will say `YES`.[^greenlight-request-3]
 
-> **If your lab's status is NOT <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code>, then we are not reviewing your materials!** If you believe you have completed the steps above but your status does not update to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code> within a day or two, please {{< var email.emailus >}}.
-
+> **If your lab's status is NOT** <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code>, then we are not reviewing your materials! If you believe you have completed the steps above but your status does not update to <code style="background-color:#FBEBBC; color:black; border-radius: 20px">pending Green-Light</code> within a day or two, please {{< var email.emailus >}}.
 :::
 
+[^greenlight-request-3]: Form responses are moderated, so it might take a day or two for your lab's status to be updated.
+
 ::: {.callout-note title="important"}
-##### **🚫 <u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed this process and received a "Green-Light" from the {{< var project.number >}} Project Leads! 🚫** {.unnumbered}
+##### <i class="fas fa-ban"></i> **<u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed this process and received a "Green-Light" from the {{< var project.number >}} Project Leads!** {.unnumbered}
 
 > **Check the** {{< var link.tracker >}} **to view your lab's status. DO NOT begin testing unless your lab's status is** <code style="background-color:#9BE095; color:black; border-radius: 20px">Green-Light for data collection</code>
 :::

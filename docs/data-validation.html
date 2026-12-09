@@ -495,8 +495,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#all-labs" id="toc-all-labs" class="nav-link active" data-scroll-target="#all-labs"><span class="header-section-number">15.1</span> ALL LABS</a></li>
-  <li><a href="#labs-not-using-eye-trackers" id="toc-labs-not-using-eye-trackers" class="nav-link" data-scroll-target="#labs-not-using-eye-trackers"><span class="header-section-number">15.2</span> Labs NOT using Eye Trackers</a></li>
-  <li><a href="#labs-using-eye-trackers" id="toc-labs-using-eye-trackers" class="nav-link" data-scroll-target="#labs-using-eye-trackers"><span class="header-section-number">15.3</span> Labs using Eye Trackers</a></li>
+  <li><a href="#labs-not-using-eye-trackers" id="toc-labs-not-using-eye-trackers" class="nav-link" data-scroll-target="#labs-not-using-eye-trackers"><span class="header-section-number">15.2</span> <i class="fas fa-video"></i> Labs NOT using Eye Trackers</a></li>
+  <li><a href="#labs-using-eye-trackers" id="toc-labs-using-eye-trackers" class="nav-link" data-scroll-target="#labs-using-eye-trackers"><span class="header-section-number">15.3</span> <i class="fas fa-crosshairs"></i> Labs using Eye Trackers</a></li>
   <li><a href="#validate-your-pilot-data" id="toc-validate-your-pilot-data" class="nav-link" data-scroll-target="#validate-your-pilot-data"><span class="header-section-number">15.4</span> Validate your pilot data</a></li>
   <li><a href="#pilot-upload" id="toc-pilot-upload" class="nav-link" data-scroll-target="#pilot-upload"><span class="header-section-number">15.5</span> Uploading validated pilot data</a></li>
   </ul>
@@ -525,20 +525,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>In order to confirm that all labs have implemented the experiment correctly and in a way that will produce analyzable data, we ask each lab to run <strong>pilot data</strong> for one or more “participants”<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> through the MB5 Data Validator. The validator checks data files against our data templates to ensure that all required variables are present and that data is in the expected format (e.g., integer, numeric, string) and response range. Examples:</p>
-<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;This data can be generated in any way you’d like: the “participant(s)” can be a real (consented) baby, a research assistant, the lab PI, a local celebrity, etc. It just can’t be data that will be included in the final analysis!</p></div></div><ul>
-<li><code>lab_id</code> should be a string that matches an entry in the <a href="https://manybabies.org/mb5-tracker" target="_blank"><strong>MB5 Project Tracker</strong></a></li>
-<li><code>participant_age_days</code> should contain an integer between 90 and 455</li>
-<li><code>preterm</code> should match one of the options in the set {‘preterm’, ‘not_preterm’}</li>
-<li><code>test_1_looking_time_novel</code> should be an integer between 0 and 5000 (looking time in ms)</li>
-</ul>
-<section id="all-labs" class="level2" data-number="15.1">
+<p>In order to confirm that all labs have implemented the experiment correctly and in a way that will produce analyzable data, we ask each lab to submit pilot data<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> as part of the Green-Lighting process.</p>
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;This data can be generated in any way you’d like: the “participant(s)” can be a real (consented) baby, a research assistant, the lab PI, your mom, a local celebrity, etc. It just can’t be data that will be included in the final analysis!</p></div></div><section id="all-labs" class="level2" data-number="15.1">
 <h2 data-number="15.1" class="anchored" data-anchor-id="all-labs"><span class="header-section-number">15.1</span> ALL LABS</h2>
-<p>All labs, regardless of data collection apparatus or procedure, will need to validate the following files to ensure they are formatted according to the MB5 Data Dictionary:</p>
+<p>All labs, regardless of data collection apparatus or procedure, will need to upload the following files:</p>
 <ul>
-<li><strong>Participant data file</strong></li>
-<li><strong>Trial data file</strong></li>
+<li><code>Participant Data</code> file</li>
+<li><code>Trial Data</code> file</li>
 </ul>
+<p>The templates for each file, along with the MB5 Data Dictionary, are available at the link below:</p>
 <div class="callout callout-style-default callout-note callout-titled" title="resource">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -549,23 +544,53 @@ resource
 </div>
 </div>
 <section id="mb5-data-dictionary-and-templates" class="level3 callout-body-container callout-body">
-<h3 class="anchored" data-anchor-id="mb5-data-dictionary-and-templates">MB5 Data Dictionary and Templates</h3>
+<h3 class="anchored" data-anchor-id="mb5-data-dictionary-and-templates"><a href="data-templates.html">MB5 Data Dictionary and Templates</a></h3>
+<blockquote class="blockquote">
 <p>Please refer to <a href="data-templates.html" class="quarto-xref"><span>Chapter 22</span></a> for more information about about data formatting and to view/download the MB5 Data Dictionary and Templates</p>
+</blockquote>
 </section>
 </div>
 </section>
-<section id="labs-not-using-eye-trackers" class="level2" data-number="15.2">
-<h2 data-number="15.2" class="anchored" data-anchor-id="labs-not-using-eye-trackers"><span class="header-section-number">15.2</span> Labs NOT using Eye Trackers</h2>
-<p>Labs not using eye trackers are asked to submit <strong>raw output files</strong> from PsychoPy or whatever stimulus-presentation software your lab uses. These file should include stimulus and timing info for trials and key presses.</p>
+<section id="labs-not-using-eye-trackers" class="level2 page-columns page-full" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="labs-not-using-eye-trackers"><span class="header-section-number">15.2</span> <i class="fas fa-video"></i> Labs NOT using Eye Trackers</h2>
+<p>In order to fill out the <code>Trial Data</code> template, labs not using eye trackers will need to manually code looking time for a pilot participant. As a reminder, the pilot participant can be anyone<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>, it does not need to be a baby!</p>
+<div class="no-row-height column-margin column-container"><div id="fn2"><p><sup>2</sup>&nbsp;see previous note</p></div></div><div class="callout callout-style-default callout-note callout-titled" title="resource">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+resource
+</div>
+</div>
+<section id="offline-coding-instructions-and-resources" class="level3 callout-body-container callout-body">
+<h3 class="anchored" data-anchor-id="offline-coding-instructions-and-resources"><a href="offline-coding.html">Offline coding instructions and resources</a></h3>
 </section>
-<section id="labs-using-eye-trackers" class="level2" data-number="15.3">
-<h2 data-number="15.3" class="anchored" data-anchor-id="labs-using-eye-trackers"><span class="header-section-number">15.3</span> Labs using Eye Trackers</h2>
-<p>Labs using eye trackers are asked to provide <strong>raw gaze data</strong> for all participants (either as a single file or 1 file/participant). This file (or files) should consist of 1 row per sampling period, with each row marked by <code>participant_id</code>, <code>trial_num</code>, and sample-level variables including <code>x_gaze</code>, <code>y_gaze</code>, and <code>pupil_diameter</code>.</p>
-<hr>
+</div>
+<p>In addition to the <code>Participant Data</code> and <code>Trial Data</code> files listed above, labs are also asked to submit:</p>
+<ul>
+<li>a <strong>raw output file</strong> from PsychoPy (or whatever stimulus-presentation software your lab uses). This file should include stimulus and timing info for trials and key presses.</li>
+<li>a <strong>raw output file</strong> from ELAN (or whatever offline-coding softare your lab uses). This file should contain timing info for looks to the stimuli.</li>
+</ul>
+</section>
+<section id="labs-using-eye-trackers" class="level2 page-columns page-full" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="labs-using-eye-trackers"><span class="header-section-number">15.3</span> <i class="fas fa-crosshairs"></i> Labs using Eye Trackers</h2>
+<p>In addition to the <code>Participant Data</code> and <code>Trial Data</code> files listed above, labs are also asked to submit:</p>
+<ul>
+<li>a <strong>raw gaze data file</strong>. This file (or files) should consist of 1 row per sampling period, with each row marked by <code>participant_id</code>, <code>trial_num</code>, and sample-level variables including <code>x_gaze</code>, <code>y_gaze</code>, and <code>pupil_diameter</code>.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></li>
+</ul>
+<div class="no-row-height column-margin column-container"><div id="fn3"><p><sup>3</sup>&nbsp;Your eye tracker might use different variable names, but it is important that this information is all captured/reported in some way!</p></div></div><hr>
 </section>
 <section id="validate-your-pilot-data" class="level2" data-number="15.4">
 <h2 data-number="15.4" class="anchored" data-anchor-id="validate-your-pilot-data"><span class="header-section-number">15.4</span> Validate your pilot data</h2>
-<p>Once you have your participant and trial data files ready to go, run them through the <strong>ManyBabies Data Validator</strong>. (Refer to the manual linked on the validator page for complete instructions).</p>
+<p>Once you have your pilot <code>Participant Data</code> and <code>Trial Data</code> files ready to go, run them through the <strong>ManyBabies Data Validator</strong>.</p>
+<p>The validator checks data files against our templates to ensure that all required variables are present and that data is in the expected format (e.g., integer, numeric, string) and response range. Examples:</p>
+<ul>
+<li><code>lab_id</code> should be a string that matches your lab’s entry in the <a href="https://manybabies.org/mb5-tracker" target="_blank"><strong>MB5 Project Tracker</strong></a></li>
+<li><code>participant_age_days</code> should contain an integer between 90 and 455</li>
+<li><code>preterm</code> should match one of the options in the set {‘preterm’, ‘not_preterm’}</li>
+<li><code>test_1_looking_time_novel</code> should be an integer between 0 and 5000 (looking time in ms)</li>
+</ul>
 <div class="callout callout-style-default callout-note callout-titled" title="resource">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -577,7 +602,32 @@ resource
 </div>
 <section id="section" class="level3 callout-body-container callout-body">
 <h3 class="anchored" data-anchor-id="section"><a href="https://manybabies.org/validator/" target="_blank"><strong>ManyBabies Data Validator</strong></a></h3>
+<blockquote class="blockquote">
+<p>Refer to the manual linked on the validator page for complete instructions.</p>
+</blockquote>
 </section>
+</div>
+<div class="callout callout-style-default callout-note callout-titled" title="important">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<div id="fig-validator" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-validator-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/validator.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-validator-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;15.1: Please ensure that both files pass validation! After you upload a file to the validator, you’ll see this box in the “Validation Results” pane. The “Error Summary” should read “<i class="fas fa-check"></i> No issues found.” If there are issues listed, please fix any errors and re-upload your file to the validator until no issues remain.
+</figcaption>
+</figure>
+</div>
+</div>
 </div>
 </section>
 <section id="pilot-upload" class="level2" data-number="15.5">

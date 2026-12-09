@@ -25,55 +25,54 @@ Stimlui will be presented on the screen according to the specifications in @sec-
 
 [^apparatus-3]: Can be a laptop screen, if needed (a large external screen is preferable)
 
-[^apparatus-4]: This can be a scene view embedded in an eye tracker, or a webcam from a laptop.
+[^apparatus-4]: This can be a scene view embedded in an eye tracker, a traditional video camera, or a webcam from a laptop.
 
 #### Addional (optional) equipment:
 
--   Eye tracker
--   Blacked-out glasses for parent to wear during experiment
-
-::: callout-caution
-PUT IN GRAPHIC SHOWING APPARATUS/SET-UP
-:::
+-   <i class="fas fa-crosshairs"></i> Eye tracker
 
 ## Software
 
 To maximize accuracy, we encourage labs to use one of the following supported hardware/software options to run the experiment:
 
 ::: {.callout-note title="resource"}
-##### **Eye tracking (Eyelink):** Experiment Builder
+#### <i class="fas fa-crosshairs"></i> **Eye tracking (Eyelink):** Experiment Builder
 
-*\[IN DEVELOPMENT, est. release date: November 2026\]*
+> \[IN DEVELOPMENT, est. release date: December 2026\]
 :::
 
 ::: {.callout-note title="resource"}
-##### **Eye tracking (Tobii):** PsychoPy
+#### <i class="fas fa-crosshairs"></i> **Eye tracking (Tobii):** PsychoPy
 
-*\[IN DEVELOPMENT, est. release date: November 2026\]*
+> \[IN DEVELOPMENT, est. release date: December 2026\]
 :::
 
 ::: {.callout-note title="resource"}
-##### **Non-eye tracking:** <a href="https://drive.google.com/drive/folders/18MByu_o8v1WKOEly_snZJlt8-Ip8xtYG?usp=drive_link" target="_blank">PsychoPy Coder</a> <i>(<a href="https://docs.google.com/document/d/1nxaWc40bQQCJFkOsAn3B-46irecrmignpF-HhiVqKWM/edit?usp=drive_link" target="_blank">manual</a>)</i>
+#### <i class="fas fa-video"></i> **Non-eye tracking:** <a href="https://drive.google.com/drive/folders/18MByu_o8v1WKOEly_snZJlt8-Ip8xtYG?usp=drive_link" target="_blank">PsychoPy Coder</a> <i>(<a href="https://docs.google.com/document/d/1nxaWc40bQQCJFkOsAn3B-46irecrmignpF-HhiVqKWM/edit?usp=drive_link" target="_blank">manual</a>)</i>
 :::
 
 Click on the software option you would like to use to access experiment and set-up order files. Let us know as soon as possible if you plan to use an alternative experiment program version not listed above.
 
-### Order files
+### Trial lists
 
-Each experiment package linked above includes one SET-UP ONLY trial list that your lab should use to set up the experiment and collect pilot/dummy data for green-lighting purposes. As discussed in @sec-orders, each lab will be provided with a custom set of trial orders to use for testing actual participants when that lab has been given a "Green-Light" for testing.
+Each experiment package linked above includes one SET-UP ONLY trial list that your lab should use to set up the experiment and collect pilot/dummy data for green-lighting purposes. As discussed in @sec-orders, each lab will be provided with a custom set of trial lists to use for testing actual participants when that lab has been given a "Green-Light" for testing.
 
 ## Set-up support
 
 ::: {.callout-note title="important"}
-**TECH SUPPORT**
+### TECH SUPPORT
 
 We encourage you to check the <a href="https://airtable.com/appRoqMKzcK3NsXt4/shr1IgPxsHgYfuyIJ/tbl8ERsO85K9HEgrb" target="_blank">MB5 Issue Tracker table</a> and the {{< var link.slack-data >}} channel in the [MB Slack workspace](https://join.slack.com/t/manybabies/shared_invite/zt-3hv85sl5d-JWzJYourJw8kCttK46l~kw){target="_blank"} to see if other labs have experienced the same issue and if there is a solution provided. **When requesting support, please be as detailed as possible in your request so that we can help you solve your issue!**
 :::
 
-::: {.callout-note title="resource"}
-### To get help with experiment set-up issues or to report technical issues to Project Leads, please use the {{< var link.issue >}} {.unnumbered}
+::: {.callout-note title="form"}
+### <i class="fas fa-pen-to-square"></i> {{< var link.issue >}} {.unnumbered}
+
+> Use this form to get help with experiment set-up issues or to report technical issues to Project Leads.
 :::
 
 ::: {.callout-note title="resource"}
-### To discuss issues and crowdsource support from fellow data-collecting labs, post about your issue in the {{< var link.slack-data >}} Slack channel {.unnumbered}
+### {{< var link.slack-data >}} Slack channel
+
+> To discuss issues and crowdsource support from fellow data-collecting labs, post about your issue on Slack.
 :::
