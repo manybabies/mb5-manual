@@ -18,9 +18,9 @@ There are a total of 12 familiarization events for each infant that vary across 
 
 #### There are two experimental designs:[^procedure-1]
 
-[^procedure-1]: Participating labs are encouraged to use an infant-controlled design, if possible. See @sec-famphase for more info.
+[^procedure-1]: Participating labs are STRONGLY ENCOURAGED to use an infant-controlled design, if possible. See @sec-famphase for more info.
 
-1.  ***Infant-controlled design***, in which the familiarization phase of each trial lasts until the infant accumulates the target familiarization looking time *(5s, 10s, or 15s)* as determined by an experimenter key press or eye-tracker automated gaze detection, OR until the max trial duration *(2x target familiarlization time)* is reached.
+1.  ***Infant-controlled design* (STRONGLY PREFERRED)**, in which the familiarization phase of each trial lasts until the infant accumulates the target familiarization looking time *(5s, 10s, or 15s)* as determined by an experimenter key press or eye-tracker automated gaze detection, OR until the max trial duration *(2x target familiarlization time)* is reached.
 2.  ***Fixed-length design***, in which the duration of the familiarization phase is pre-established *(5s, 10s, or 15s)* regardless of infant looking time.
 
 In both versions, the duration of each test period is fixed at 5s (10s total per trial).
@@ -75,9 +75,7 @@ Following the conclusion of the second test period, the Pre-Trial Attention-Gett
 
 Each infant will view both stimulus sets (*ManyFribbles* and *ManyFractals*), with presentation blocked by stimulus set and presentation order (ie.g., Fribbles first or Fractals first) and counterbalanced across infants. Additionally, within each stimulus set, infants will experience all combinations of complexity level (*low*, *high*) and familiarization time (*5s*, *10s*, *15s*). @tbl-familiarization provides an example list of the 12 trial types that an infant would see, with example stimuli for each trial type shown in the right-most columns.
 
-Project Leads have generated a set of **XXX**[^procedure-6] order lists which counterbalance many variables (e.g., *block order*, *stimulus* x *complexity level* x *familiarization time* combinations, *novel side during test periods*) both within and across labs. **Labs will be provided with a "pilot order" and corresponding stimuli** for the purposes of experimental set-up and pilot testing.
-
-[^procedure-6]: INSERT TOTAL NUMBER WHEN READY
+Project Leads have generated a set of **1536** order lists which counterbalance many variables (e.g., *block order*, *stimulus* x *complexity level* x *familiarization time* combinations, *novel side during test periods*) both within and across labs. **A "pilot order" and corresponding stimuli will be provided with experiment files** for the purposes of experimental set-up and pilot testing.
 
 **Each lab will be assigned a set of 16 orders at the time of "Green-Lighting" to use for testing.** For labs collecting sample sizes larger than 16, orders can be used more than once.
 
