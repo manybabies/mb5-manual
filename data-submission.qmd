@@ -2,18 +2,6 @@
 
 ## {{< fa circle-check title="checkmark">}} Data Validation
 
-Please follow the same procedure outlined in @sec-validation and @sec-datatemplates to format your participant and trial data according to the specifications in the MB5 Data Dictionary.
-
-::: {.callout-note title="resource"}
-### {{< fa book title="book">}} {{< var link.dictionary >}}
-:::
-
-::: {.callout-note title="resource"}
-<h3 style="margin-top:0.2rem;">{{< fa table title="data table">}} [**Participant Data template**](https://drive.google.com/file/d/1qGRYyzkJ1Vla4kwDEpClFCu4Opw9dcRB/view?usp=sharing){target="_blank"}</h3>
-
-### {{< fa table title="data table">}} [**Trial Data template**](https://drive.google.com/file/d/135BqqPR9EsK62wo1D5RqvmMPeKu4kcKn/view?usp=drive_link){target="_blank"}
-:::
-
 After preparing your `Participant Data` and `Trial Data` files, please use the MB Data Validator to ensure your lab’s data is formatted correctly.
 
 ::: {.callout-note title="resource"}

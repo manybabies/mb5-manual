@@ -34,7 +34,7 @@ You can use an online tool such as this <a href="https://www.calculator.net/age-
 -   **No known visual processing impairment**: the infant has no known issues that would directly impede their ability to process visual stimuli
 
 ::: {.callout-note title="note"}
-### MB5 is inclusive by default
+##### **MB5 IS INCLUSIVE BY DEFAULT**
 
 Infants with other characteristics that are commonly used as exclusion criteria in developmental studies (e.g., hearing impairment, premature birth, bilingual, etc.) can be included in the sample.
 
@@ -59,7 +59,7 @@ Some laboratories have the practice of testing babies in more than one study dur
 We will ask you to document your lab's recruitment practices, initial plan regarding how many babies you will run, and stopping rule (e.g., stop when we reach the specified *N*, stop when the study data collection period ends) via the Pre-Test Form. It is important to document any changes to your recruitment/stopping rule with a submission of the {{< var link.issue >}}.
 
 ::: {.callout-note title="important"}
-#### It is critical for the integrity of the data analysis that you DO NOT make any decisions about how many babies to test based on:
+##### **It is critical for the integrity of the data analysis that you DO NOT make any decisions about how many babies to test based on:**
 
 -   **the data being generated in your lab, or**
 -   **the number of participant exclusions**

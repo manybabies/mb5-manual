@@ -13,7 +13,7 @@ Thank you for contributing to {{< var link.projectwebsite >}}, a project of {{< 
 :::
 
 ::: {.callout-note title="important"}
-### {{< fa brands pagelines title="leaves on a vine">}} This lab manual is a living document
+##### {{< fa brands pagelines title="leaves on a vine">}} **This lab manual is a living document**
 
 Please refer to this online version of the manual (rather than printing or saving a PDF) to get the most up-to-date information about the project. You can see when the manual was last updated via the "Published" date above.
 

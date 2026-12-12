@@ -15,7 +15,7 @@ We recommend administering the questionnaire AFTER baby participates in the expe
 You can administer the questionnaire in whatever format you choose (e.g., paper form, Qualtrics/Google form) that is in compliance with your lab's ethics approval and standard practice.
 
 ::: {.callout-note title="caution"}
-### {{< fa magnifying-glass-chart title="magnifying glass looking at data">}} CHECK FOR MISSING DATA
+##### {{< fa magnifying-glass-chart title="magnifying glass looking at data">}} **CHECK FOR MISSING DATA**
 
 While parents/guardians can choose to not respond to individual questions, please **CHECK THE FORM BEFORE THE RESPONDANT LEAVES YOUR LAB** to avoid accidental blank responses/missing data.[^demographics-3]
 :::
@@ -33,7 +33,7 @@ We encourage labs to translate and/or adapt the questionnaire template as needed
 [^demographics-4]: @Singh2024
 
 ::: {.callout-note title="note"}
-## Note about translations/adaptations {.unnumbered}
+##### **NOTE ABOUT TRANSLATIONS/ADAPTATIONS:**
 
 Translations/adaptations of the MB5 Demographics Questionnaire will be available in the Demographics Questionnaire Directory (below) as they become available.[^demographics-5]
 

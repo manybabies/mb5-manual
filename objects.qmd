@@ -11,7 +11,7 @@ We recommend administering the questionnaire AFTER baby participates in the expe
 You can administer the questionnaire in whatever format you choose (e.g., paper form, Qualtrics/Google form) that is in compliance with your lab's ethics approval and standard practice.
 
 ::: {.callout-note title="caution"}
-### {{< fa magnifying-glass-chart title="magnifying glass looking at data">}} CHECK FOR MISSING DATA
+##### {{< fa magnifying-glass-chart title="magnifying glass looking at data">}} **CHECK FOR MISSING DATA**
 
 Just like the Demographics Questionnaire, please **CHECK THE FORM BEFORE THE RESPONDANT LEAVES YOUR LAB** to avoid accidental blank responses/missing data. While parents/guardians can choose not to answer any item, we want to make sure items are not left blank by mistake.
 :::
@@ -21,7 +21,7 @@ Just like the Demographics Questionnaire, please **CHECK THE FORM BEFORE THE RES
 We have created an English-language version of the Object Experience Questionnaire (`mb5_obj-exp-questionnaire_english`). If you are collecting data in a language other than English, please do your best to translate the questionnaire so that you giving the same instructions as the template.
 
 ::: {.callout-note title="note"}
-## Note about translations/adaptations {.unnumbered}
+##### **NOTE ABOUT TRANSLATIONS/ADAPTATIONS:**
 
 Translations/adaptations of the MB5 Object Experience Questionnaire will be available in the Object Experience Questionnaire Directory (below) as they become available.
 
@@ -42,7 +42,7 @@ Translations/adaptations of the MB5 Object Experience Questionnaire will be avai
 All labs must upload a blank copy of the Demographics Questionnaire they will be using for MB5 via the MB5 Green-Lighting Form *(even if you are using the provided template with no modifications!)*.
 
 ::: {.callout-note title="form"}
-### {{< fa pen-to-square title="form">}}{{\< var link.greenlight \>}}
+### {{< fa pen-to-square title="form">}} {{< var link.greenlight >}}
 
 > Naming convention: `mb5_labID_obj-exp-questionnaire.pdf`
 

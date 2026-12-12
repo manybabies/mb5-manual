@@ -1,7 +1,7 @@
 # {{< fa clapperboard title="movie clapperboard">}} Walkthrough videos {#sec-walkthrough}
 
 ::: {.callout-note title="important"}
-### {{< fa hand title="hand">}} Please WAIT to upload your walkthrough video until you have set up the experiment in your lab.
+##### {{< fa hand title="hand">}} **Please WAIT to upload your walkthrough video until you have set up the experiment in your lab.**
 
 We want to see how the experiment is displayed as an infant participant would see it.
 :::

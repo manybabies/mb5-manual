@@ -1,7 +1,7 @@
 # {{< fa regular handshake title="A handshake">}} MB5 Collaboration Agreement {#sec-collaboration}
 
 ::: {.callout-note title="important"}
-**BY PARTICIPATING IN** {{< var project.number >}}**, YOU AGREE TO ABIDE BY THIS** {{< var project.number >}} **COLLABORATION AGREEMENT**
+##### **BY PARTICIPATING IN** {{< var project.number >}}**, YOU AGREE TO ABIDE BY THIS** {{< var project.number >}} **COLLABORATION AGREEMENT**
 :::
 
 All ManyBabies projects have a **Collaboration Agreement**, which is a document that outlines the anticipated products, roles and responsibilities, and planned authorship model for publications. This agreement is intended to provide clarity and transparency for all contributors. If you have questions about this agreement or would like to suggest an amendment, please [contact the Project Leads]({{< var email.mailto >}}).

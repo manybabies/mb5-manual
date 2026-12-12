@@ -29,26 +29,26 @@ Stimlui will be presented on the screen according to the specifications in @sec-
 
 #### Addional (optional) equipment:
 
--   <i class="fas fa-crosshairs"></i> Eye tracker
+-   {{< fa crosshairs title="eye tracker crosshairs">}} Eye tracker
 
 ## Software
 
 To maximize accuracy, we encourage labs to use one of the following supported hardware/software options to run the experiment:
 
 ::: {.callout-note title="resource"}
-#### <i class="fas fa-crosshairs"></i> **Eye tracking (Eyelink):** Experiment Builder
+### {{< fa crosshairs title="eye tracker crosshairs">}} **Eye tracking (Eyelink):** Experiment Builder
 
 > \[IN DEVELOPMENT, est. release date: December 2026\]
 :::
 
 ::: {.callout-note title="resource"}
-#### <i class="fas fa-crosshairs"></i> **Eye tracking (Tobii):** PsychoPy
+### {{< fa crosshairs title="eye tracker crosshairs">}} **Eye tracking (Tobii):** PsychoPy
 
 > \[IN DEVELOPMENT, est. release date: December 2026\]
 :::
 
 ::: {.callout-note title="resource"}
-#### <i class="fas fa-video"></i> **Non-eye tracking:** <a href="https://drive.google.com/drive/folders/18MByu_o8v1WKOEly_snZJlt8-Ip8xtYG?usp=drive_link" target="_blank">PsychoPy Coder</a> <i>(<a href="https://docs.google.com/document/d/1nxaWc40bQQCJFkOsAn3B-46irecrmignpF-HhiVqKWM/edit?usp=drive_link" target="_blank">manual</a>)</i>
+### {{< fa video title="video camera">}}  **Non-eye tracking:** <a href="https://drive.google.com/drive/folders/18MByu_o8v1WKOEly_snZJlt8-Ip8xtYG?usp=drive_link" target="_blank">PsychoPy Coder</a> <i>(<a href="https://docs.google.com/document/d/1nxaWc40bQQCJFkOsAn3B-46irecrmignpF-HhiVqKWM/edit?usp=drive_link" target="_blank">manual</a>)</i>
 :::
 
 Click on the software option you would like to use to access experiment and set-up order files. Let us know as soon as possible if you plan to use an alternative experiment program version not listed above.
@@ -60,7 +60,7 @@ Each experiment package linked above includes one SET-UP ONLY trial list that yo
 ## Set-up support
 
 ::: {.callout-note title="important"}
-### {{< fa circle-question title="question mark">}} TECH SUPPORT
+##### {{< fa circle-question title="question mark">}} **TECH SUPPORT**
 
 We encourage you to check the <a href="https://airtable.com/appRoqMKzcK3NsXt4/shr1IgPxsHgYfuyIJ/tbl8ERsO85K9HEgrb" target="_blank">MB5 Issue Tracker table</a> and the {{< var link.slack-data >}} channel in the [MB Slack workspace](https://join.slack.com/t/manybabies/shared_invite/zt-3hv85sl5d-JWzJYourJw8kCttK46l~kw){target="_blank"} to see if other labs have experienced the same issue and if there is a solution provided. **When requesting support, please be as detailed as possible in your request so that we can help you solve your issue!**
 :::
