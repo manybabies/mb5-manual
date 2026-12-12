@@ -40,12 +40,12 @@ book:
     footer: license.qmd
   chapters:
     - index.qmd
+    - part: project-tracker.qmd
     - part: general-info.qmd
       chapters:
         - lab-overview.qmd
         - collab-agreement.qmd
         - contact-info.qmd
-        - project-tracker.qmd
         - test-dates.qmd
     - part: getting-started.qmd
       chapters: 

@@ -1,14 +1,24 @@
-# {{< fa table-list title="tracker">}} MB5 Project Tracker {#sec-tracker}
+# <i class="fa-solid fa-table-list"></i> MB5 Project Tracker {#sec-tracker} 
+
+This is the **MB5 Project Tracker**. It contains one row for each lab participating in MB5, with the most up-to-date information we have about each lab's status and testing parameters. 
+
+**Please refer to the Project Tracker throughout your participation in MB5** to ensure that your lab's information is correct and to track your progress through the initial set-up/"Green-Lighting" process (much more information about this is provided in the following sections of this manual). 
+
+You will see a list of the materials your lab needs to upload (e.g., ethics approvial, questionnaires) in the `Materials to upload` column. As you upload materials, they will move to the `Uploaded materials` column.^[Uploads are moderated, so it might take a day or two for updates to be reflected on the Tracker. Thank you for your patience!] Project leads will review your lab's materials ONLY when all materials have been uploaded (i.e., `All Green-Lighting materials uploaded`="YES" and `Materials to upload` is empty).
+
+::: {.callout-note title="note"}
+The Project Tracker is sorted alphabetically by `LabID` by default. You can easily find your lab's record by searching for your LabID, institution, or other information by clicking on the {{< fa magnifying-glass title="magnifying glass">}} icon in the top right of the window. You can also filter, group, or sort records using the icons in the toolbar. Scroll to the right to view all columns.
+:::
+
+<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx?viewControls=on" frameborder="0" onmousewheel width="100%" height="600" style="background: transparent; border: 1px solid #ccc;">
+
+</iframe>
 
 ::: {.callout-note title="resource"}
 ### {{< fa table-list title="tracker">}} **View the MB5 Project Tracker on the [MB5 website](https://manybabies.org/mb5-tracker) or [full screen](https://airtable.com/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx/tbl0Zh6PHRnbJUqEu?viewControls=on)**
 :::
 
-> Note: Default view is alphabetical by "LabID". You can filter, sort, or search records using the icons in the toolbar. Scroll to the right to view all columns.
-
-<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx?viewControls=on" frameborder="0" onmousewheel width="100%" height="600" style="background: transparent; border: 1px solid #ccc;">
-
-</iframe>
+<br>
 
 ## {{< fa cloud-arrow-up title="upload">}} Upload materials or update information
 
@@ -17,7 +27,7 @@
 ::: {.callout-note title="form"}
 ### {{< fa pen-to-square title="form">}} {{< var link.signup >}}
 
-> Sign up for MB5 data collection or update planned testing info
+> Sign up for MB5 data collection or update planned testing info. Use this form if your `LabID` does not appear in the list above.
 :::
 
 ::: {.callout-note title="form"}
