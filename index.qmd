@@ -9,7 +9,7 @@
 Thank you for contributing to {{< var link.projectwebsite >}}, a project of {{< var link.mbdotorg >}}!
 
 ::: {.callout-note title="important"}
-### {{< fa regular handshake size=xl title="A handshake">}} **BY PARTICIPATING IN THIS PROJECT, YOU AGREE TO ABIDE BY THE** [**MB5 COLLABORATION AGREEMENT**](#sec-collaboration)
+##### {{< fa regular handshake size=xl title="A handshake">}} **BY PARTICIPATING IN THIS PROJECT, YOU AGREE TO ABIDE BY THE** [**MB5 COLLABORATION AGREEMENT**](#sec-collaboration)
 :::
 
 ::: {.callout-note title="important"}
@@ -23,7 +23,7 @@ Please refer to this online version of the manual (rather than printing or savin
 :::
 
 ::: {.callout-note title="note"}
-#### {{< fa comment-dots title="comment">}} Help us improve the manual!
+##### {{< fa comment-dots title="comment">}} **Help us improve the manual!**
 
 If you find any errors (big or small!) or would like to suggest edits/improvements, we want to hear about it! You can let us know by creating an issue via the {{< var link.manualgithub >}} <i>(click on `Issues` then `New issue`)</i>.
 :::
