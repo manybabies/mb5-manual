@@ -1,6 +1,6 @@
 /*-- scss:uses --*/
 @use 'tufte-fonts';
-@use 'solarized';
+@use 'manybabies';
 
 @use '../fonts/fontawesome/scss/variables' as fa with (
   $font-path: 'resources/fonts/fontawesome/webfonts'
@@ -53,15 +53,15 @@ h1.title {
 }
 
 $boxes: (
-	'important'              var(--red)     fa.$var-circle-exclamation,
-	'resource'               var(--blue)    fa.$var-link,
-	'information'            var(--violet)   fa.$var-circle-info,
-	'caution'                var(--orange)  fa.$var-triangle-exclamation,
-	'code'                   var(--base0)   fa.$var-code,
-	'email'                  var(--magenta)   fa.$var-envelope,
-	'note'                   var(--cyan)    fa.$var-pencil,
-	'form'                   var(--green)  fa.$var-pen-to-square,
-	'readings'               var(--yellow) fa.$var-book,
+	'important'              var(--red)          fa.$var-circle-exclamation,
+	'resource'               var(--blue)         fa.$var-link,
+	'information'            var(--yellow)       fa.$var-circle-info,
+	'caution'                var(--lightorange)  fa.$var-triangle-exclamation,
+	'code'                   var(--base0)        fa.$var-code,
+	'email'                  var(--blue)         fa.$var-envelope,
+	'note'                   var(--green)        fa.$var-pencil,
+	'form'                   var(--darkorange)   fa.$var-pen-to-square,
+	'project tracker'        var(--mb5)          fa.$var-table-list,
 );
 
 @each $name, $color, $icon in $boxes {
