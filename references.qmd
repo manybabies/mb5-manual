@@ -1,4 +1,4 @@
-# References {.unnumbered}
+# <i class="fa-solid fa-book-bookmark"></i> References {#sec-references}
 
 ::: {#refs}
 :::

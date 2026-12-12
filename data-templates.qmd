@@ -1,4 +1,4 @@
-# {{< fa table title="data table">}} Data dictionary and templates {#sec-datatemplates}
+# <i class="fa-solid fa-table"></i> Data dictionary and templates {#sec-datatemplates}
 
 ## Data overview
 
@@ -11,7 +11,9 @@ In addition, labs are asked to submit **DE-IDENTIFIED** raw data files. For labs
 
 ## {{< fa book title="book">}} MB5 Data Dictionary
 
-The **MB5 Data Dictionary**^[You might have also heard "data dictionaries" referred to as "codebooks."] lists all of the variables that should be included in the `Participant Data` and `Trial Data` files. Each row of the dictionary contains a variable and that variable’s specified format (e.g., string, integer), example value(s), and description. It is important that your lab’s data follows these specifications **exactly** in order to allow for data harmonization with the full dataset.
+The **MB5 Data Dictionary**[^data-templates-1] lists all of the variables that should be included in the `Participant Data` and `Trial Data` files. Each row of the dictionary contains a variable and that variable’s specified format (e.g., string, integer), example value(s), and description. It is important that your lab’s data follows these specifications **exactly** in order to allow for data harmonization with the full dataset.
+
+[^data-templates-1]: You might have also heard "data dictionaries" referred to as "codebooks."
 
 ::: {.callout-note title="resource"}
 ### {{< fa book title="book">}} {{< var link.dictionary >}}
@@ -65,9 +67,9 @@ Please **do not leave any fields blank**. If something does not logically have a
 Files must be in CSV (comma separated values) format. PLEASE NOTE that saving in this format will remove any formulas or other non-plain-text features of your spreadsheet (e.g,. color fills, formatting); all information should be captured in the text within each cell.
 :::
 
-Please download a copy of each template below and use them as guides for formatting your lab’s data.[^data-templates-1]
+Please download a copy of each template below and use them as guides for formatting your lab’s data.[^data-templates-2]
 
-[^data-templates-1]: The templates include some sample data to supplement the data dictionary. Make sure to delete this sample data from the templates before entering your own data!
+[^data-templates-2]: The templates include some sample data to supplement the data dictionary. Make sure to delete this sample data from the templates before entering your own data!
 
 ::: {.callout-note title="resource"}
 ### {{< fa table title="data table">}} [Participant Data template](https://drive.google.com/file/d/11W4pPAzSuseQxlVs-c1pATjg1GTnTPAe/view?usp=sharing){target="_blank"}

@@ -1,4 +1,4 @@
-# <i class="fa-solid fa-table-list"></i> MB5 Project Tracker {#sec-tracker} 
+# <i class="fa-solid fa-table-list"></i> MB5 Project Tracker {#sec-tracker .unnumbered} 
 
 This is the **MB5 Project Tracker**. It contains one row for each lab participating in MB5, with the most up-to-date information we have about each lab's status and testing parameters. 
 
@@ -10,7 +10,7 @@ You will see a list of the materials your lab needs to upload (e.g., ethics appr
 The Project Tracker is sorted alphabetically by `LabID` by default. You can easily find your lab's record by searching for your LabID, institution, or other information by clicking on the {{< fa magnifying-glass title="magnifying glass">}} icon in the top right of the window. You can also filter, group, or sort records using the icons in the toolbar. Scroll to the right to view all columns.
 :::
 
-<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx?viewControls=on" frameborder="0" onmousewheel width="100%" height="600" style="background: transparent; border: 1px solid #ccc;">
+<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx?viewControls=on" frameborder="0" onmousewheel width="100%" height="600" style="background: transparent; border: 5px solid #B0437F;">
 
 </iframe>
 

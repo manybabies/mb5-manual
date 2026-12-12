@@ -1,4 +1,4 @@
-# {{< fa play title="play symbol">}} Getting started {#sec-gettingstarted .unnumbered}
+# <i class="fa-solid fa-play"></i> Getting started {#sec-gettingstarted .unnumbered}
 
 This section covers some basic aspects of the project and steps that your lab will need to complete **BEFORE you set up and run the experiment**.
 

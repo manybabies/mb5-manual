@@ -40,7 +40,7 @@ book:
     footer: license.qmd
   chapters:
     - index.qmd
-    - part: project-tracker.qmd
+    - project-tracker.qmd
     - part: general-info.qmd
       chapters:
         - lab-overview.qmd
@@ -71,8 +71,9 @@ book:
       chapters:
         - offline-coding.qmd
         - data-reporting.qmd
-        - data-templates.qmd
         - data-submission.qmd
+  appendices:
+    - data-templates.qmd
     - references.qmd
   page-footer: 
     left: "ManyBabies5 Lab Manual"

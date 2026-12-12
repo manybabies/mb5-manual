@@ -2,7 +2,7 @@
 
 ## {{< fa circle-check title="checkmark">}} Data Validation
 
-After preparing your `Participant Data` and `Trial Data` files, please use the MB Data Validator to ensure your lab’s data is formatted correctly.
+After preparing your `Participant Data` and `Trial Data` files according to the guidelines in @sec-datatemplates, please use the MB Data Validator to ensure your lab’s data is formatted correctly.
 
 ::: {.callout-note title="resource"}
 ### {{< fa circle-check title="checkmark">}} {{< var link.validator >}}
