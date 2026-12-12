@@ -1,31 +1,32 @@
-# Ethics approval {#sec-ethics}
+# {{< fa scale-balanced title="scales">}} Ethics approval {#sec-ethics}
 
-## Overview
 
+::: {.callout-note title="important"}
 ### All data-collecting labs are required to obtain ethics approval from their local oversight board (e.g., IRB)^[If your lab/institution does not have a formal ethics oversight board, please refer to <a href="https://docs.google.com/document/d/e/2PACX-1vR2nv4Wy1soDS4cBBNy9QZOyewvvjP1ka1reBRhAIzcrNi0reJxgHuhGS7f7i2wE0ScQuppek8Al_21/pub" target="_blank">MB's general ethics guidance</a> and contact the Project Leads to confirm ethics compliance.] to collect data for {{< var project.number >}}.
+:::
 
 As this process can take time, it is a good idea to **get started on your ethics approval application as soon as possible**. Approvals must be in place and a copy submitted (via the process described below) before you can obtain a Green-Light to collect data. An **example ethics protocol** can be viewed [here](https://docs.google.com/document/d/e/2PACX-1vRA7WJbMr-NCoqQ7eFfE9nthZPsLFlTw9_mTAX1PY2nAqLfec77MJn-Phq1zwGX4w/pub).^[This protocol was prepared for the ethics board at Arizona State University in the United States, and therefore some of the information might not be applicable for all contexts.] Additional protocols shared with us can be found in the {{< var link.tracker >}}.^[Scroll to the right to view the "Ethics protocol" column] 
 
 [Contact us]({{< var email.mailto >}}) if you need advice or help with obtaining ethics approval.
 
 ::: {.callout-note title="note"}
-### Umbrella protocols
+### {{< fa umbrella title="umbrella">}} Umbrella protocols
 In some cases, labs will already have approval for {{< var project.number >}} under an “umbrella protocol” (i.e., a protocol that covers multiple studies in one lab). In these cases, the ethics approval should still be uploaded as described below.
 :::
 
-## Permission to collect/share demographic data
+## {{< fa share title="share">}} Data sharing
+
+### Permission to collect/share demographic data
 
 {{< var project.number >}} (like all ManyBabies projects) asks labs to collect a number of demographic background variables (e.g., *gestational age*, *sex*, *parental education*, *community of descent*) to be shared along with the main experimental data after full de-identification is confirmed (see @sec-demographics for more information). Not all of those variables are part of the main planned analysis. Even so, it is highly relevant to collect them for describing our sample, for follow-up and secondary analyses, and for checking the representativeness of the sample.
 
 ::: {.callout-note title="important"}
-### Data sharing
-
-#### Please make sure you have permission to publicly share anonymized/de-identified raw data (including required demographic info), as this is a condition of participation. {.unnumbered}
+### **Please make sure you have permission to publicly share anonymized/de-identified raw data (including required demographic info), as this is a condition of participation.** {.unnumbered}
 
 {{< var email.contactus >}} if your ethics board raises concerns about collecting and/or sharing these data.
 :::
 
-## Permission to share video recordings
+### Permission to share video recordings
 
 We ***strongly encourage*** labs (where possible) to store and share video recordings of their testing sessions on {{< var link.databrary >}}, which is a secure site created for this purpose. Databrary allows for different levels of privacy: *fully private* (available only to the uploading research group), *shared only with Databrary-approved researchers*, or *fully open*. Storing/sharing videos via Databrary requires the following:
 
@@ -39,14 +40,14 @@ We ***strongly encourage*** labs (where possible) to store and share video recor
 We are aware that many laboratories, particularly those based in regions governed by GDPR, may not be allowed by their institutions to use Databrary. In these circumstances, we encourage labs to use alternative methods for sharing their videos where possible ([**email us**]({{< var email.mailto >}}) to discuss options).
 :::
 
-## Uploading ethics approval documentation {#ethics-upload}
+## {{< fa cloud-arrow-up title="upload">}} Uploading ethics approval documentation {#ethics-upload}
 
 Documentation of your lab's **ethics approval** must be submitted prior to data collection via the MB5 Green-Lighting Form.
 
 We also encourage labs to share **ethics application materials** and **consent forms**, but this is not a requirement of participation. 
 
 ::: {.callout-note title="form"}
-### {{< var link.greenlight >}}
+### {{< fa pen-to-square title="form">}} {{< var link.greenlight >}}
 
 > Naming convention: `mb5_labID_ethics.pdf`
 

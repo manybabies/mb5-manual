@@ -1,24 +1,39 @@
-# MB5 Project Tracker {#sec-tracker}
+# {{< fa table-list title="tracker">}} MB5 Project Tracker {#sec-tracker}
 
 ::: {.callout-note title="resource"}
-View the MB5 Project Tracker on the [MB5 website](https://manybabies.org/mb5-tracker) or [full screen](https://airtable.com/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx/tbl0Zh6PHRnbJUqEu?viewControls=on)
+### {{< fa table-list title="tracker">}} **View the MB5 Project Tracker on the [MB5 website](https://manybabies.org/mb5-tracker) or [full screen](https://airtable.com/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx/tbl0Zh6PHRnbJUqEu?viewControls=on)**
 :::
 
 > Note: Default view is alphabetical by "LabID". You can filter, sort, or search records using the icons in the toolbar. Scroll to the right to view all columns.
 
-<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx?viewControls=on" frameborder="0" onmousewheel width="100%" height="500" style="background: transparent; border: 1px solid #ccc;">
+<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrLGYAb9VA1VvxOx?viewControls=on" frameborder="0" onmousewheel width="100%" height="600" style="background: transparent; border: 1px solid #ccc;">
 
 </iframe>
 
-
-
--   #### {{< var link.signup >}}: Sign up for MB5 data collection or update planned testing info
-
--   #### {{< var link.greenlight >}}: Upload study materials (e.g., ethics approval, walkthrough video)
-
--   #### {{< var link.pretest >}}: Share lab testing information and request a Green-Light for testing
-
--   #### {{< var link.upload >}}: Upload data
+## {{< fa cloud-arrow-up title="upload">}} Upload materials or update information
 
 > Note: Responses to these forms are moderated, so updates might not appear on the tracker immediately. If you think your lab's information is incorrect, please {{< var email.emailus >}}.
 
+::: {.callout-note title="form"}
+### {{< fa pen-to-square title="form">}} {{< var link.signup >}}
+
+> Sign up for MB5 data collection or update planned testing info
+:::
+
+::: {.callout-note title="form"}
+### {{< fa pen-to-square title="form">}} {{< var link.greenlight >}}
+
+> Upload study materials (e.g., ethics approval, questionnaires, walkthrough video, pilot data)
+:::
+
+::: {.callout-note title="form"}
+### {{< fa pen-to-square title="form">}} {{< var link.pretest >}}
+
+> Share lab testing information and request a Green-Light for testing
+:::
+
+::: {.callout-note title="form"}
+### {{< fa pen-to-square title="form">}} {{< var link.upload >}}
+
+> Upload experimental data
+:::

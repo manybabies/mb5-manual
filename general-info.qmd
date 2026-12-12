@@ -1,4 +1,4 @@
-# General information {#sec-generalinfo}
+# {{< fa circle-info title="info circle">}} General information {#sec-generalinfo}
 
 This section includes contact info, important links, data collection start and end dates, and the list of steps each lab must take to succcessfully collect and contribute data for {{< var project.number >}}.
 

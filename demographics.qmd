@@ -1,4 +1,4 @@
-# Demographics questionnaire {#sec-demographics}
+# {{< fa clipboard-list title="questionnaire">}} Demographics Questionnaire {#sec-demographics}
 
 <br> **Please use an appropriate version of the** {{< var project.number >}} **Demographics Questionnaire**[^demographics-1] to collect information about participants and their families/caregivers.
 
@@ -15,7 +15,7 @@ We recommend administering the questionnaire AFTER baby participates in the expe
 You can administer the questionnaire in whatever format you choose (e.g., paper form, Qualtrics/Google form) that is in compliance with your lab's ethics approval and standard practice.
 
 ::: {.callout-note title="caution"}
-### CHECK FOR MISSING DATA
+### {{< fa magnifying-glass-chart title="magnifying glass looking at data">}} CHECK FOR MISSING DATA
 
 While parents/guardians can choose to not respond to individual questions, please **CHECK THE FORM BEFORE THE RESPONDANT LEAVES YOUR LAB** to avoid accidental blank responses/missing data.[^demographics-3]
 :::
@@ -42,22 +42,22 @@ Translations/adaptations of the MB5 Demographics Questionnaire will be available
 
 [^demographics-5]: Existing translations/adaptations of the original MB-Demographics template are available via the <a href="https://osf.io/nqc92/files/osfstorage" target="_blank">MB-Demographics OSF repository</a>.
 
-## MB5 Demographics Questionnaire Directory
+## {{< fa clipboard-list title="questionnaire">}} MB5 Demographics Questionnaire Directory
 
 ::: {.callout-note title="resource"}
-### [**MB5 Demographics Questionnaire Directory**]({{< var url.demographics >}}){target="_blank"}
+### {{< fa clipboard-list title="questionnaire">}}[**MB5 Demographics Questionnaire Directory**]({{< var url.demographics >}}){target="_blank"}
 
 > Please refer to the "README" file in this directory for more information on using/translating/adapting templates.
 
 -   [English (USA) Google Doc template](https://docs.google.com/document/d/1OlZrs-5ZoR0nrKCcwXUf3OWB5PVh1uRwUARWMVhWRy0/template/preview){target="_blank"}
 :::
 
-## Uploading the demographics questionnaire
+## {{< fa cloud-arrow-up title="upload">}} Uploading the Demographics Questionnaire
 
 All labs must upload a blank copy of the Demographics Questionnaire they will be using for MB5 via the MB5 Green-Lighting Form *(even if you are using the provided template with no modifications!)*.
 
 ::: {.callout-note title="form"}
-### {{< var link.greenlight >}}
+### {{< fa pen-to-square title="form">}} {{< var link.greenlight >}}
 
 > Naming convention: `mb5_labID_demographics.pdf`
 

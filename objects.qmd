@@ -1,4 +1,4 @@
-# Object Experience questionnaire {#sec-objects}
+# {{< fa clipboard-list title="questionnaire">}} Object Experience Questionnaire {#sec-objects}
 
 <br> Although the visual stimuli for this study are completely novel, we would like to get a measure of if infants have any experience with objects similar to the *ManyFractals* and *ManyFribbles* used in the experiment.
 
@@ -11,7 +11,7 @@ We recommend administering the questionnaire AFTER baby participates in the expe
 You can administer the questionnaire in whatever format you choose (e.g., paper form, Qualtrics/Google form) that is in compliance with your lab's ethics approval and standard practice.
 
 ::: {.callout-note title="caution"}
-### CHECK FOR MISSING DATA
+### {{< fa magnifying-glass-chart title="magnifying glass looking at data">}} CHECK FOR MISSING DATA
 
 Just like the Demographics Questionnaire, please **CHECK THE FORM BEFORE THE RESPONDANT LEAVES YOUR LAB** to avoid accidental blank responses/missing data. While parents/guardians can choose not to answer any item, we want to make sure items are not left blank by mistake.
 :::
@@ -28,25 +28,23 @@ Translations/adaptations of the MB5 Object Experience Questionnaire will be avai
 > We are unable to centrally verify the accuracy of all translations/adaptations. Labs are responsible for reviewing adaptations to ensure that they are appropriate for their context and query the constructs in the original template. Labs are encouraged to work with others in their geographic region to create a context-appropriate version of the questionnaire. If you have questions about translations/adaptations, please {{< var email.emailus >}}.
 :::
 
-## {{< var project.number >}} Object Experience Questionnaire Directory
+## {{< fa clipboard-list title="questionnaire">}} {{< var project.number >}} Object Experience Questionnaire Directory
 
 ::: {.callout-note title="resource"}
-### [**MB5 Object Experience Questionnaire Directory**]({{< var url.obj-exp >}}){target="_blank"}
+### {{< fa clipboard-list title="questionnaire">}} [**MB5 Object Experience Questionnaire Directory**]({{< var url.obj-exp >}}){target="_blank"}
 
 -   [English Google Doc template](https://docs.google.com/document/d/1dj59Vlkpl6tp0z3dMMF97fHG2arl02joTFaO9Al5iBM/template/preview){target="_blank"}
 -   [English Google Form template](https://docs.google.com/forms/d/1UXLa5lBtQh4SeRvMsWsC0ffOiqKajn7wigo4DE1CNUo/template/preview){target="_blank"}
 :::
 
-## Uploading the Object Experience Questionnaire
+## {{< fa cloud-arrow-up title="upload">}} Uploading the Object Experience Questionnaire
 
 All labs must upload a blank copy of the Demographics Questionnaire they will be using for MB5 via the MB5 Green-Lighting Form *(even if you are using the provided template with no modifications!)*.
 
 ::: {.callout-note title="form"}
-### {{< var link.greenlight >}}
+### {{< fa pen-to-square title="form">}}{{\< var link.greenlight \>}}
 
 > Naming convention: `mb5_labID_obj-exp-questionnaire.pdf`
 
 Please ensure that all uploaded materials are clearly labeled in the filename with your LabID (e.g. `mb5_babylabPrinceton_obj-exp-questionnaire.pdf`). Check the list of {{< var link.labids >}} to confirm your lab's unique LabID before uploading.
 :::
-
-

@@ -1,4 +1,4 @@
-# Procedure {#sec-procedure}
+# {{< fa diagram-predecessor title="procedure">}} Procedure {#sec-procedure}
 
 ::: {.callout-note title="important"}
 ### LABS SHOULD ADHERE TO THESE SPECIFICATIONS AS CLOSELY AS POSSIBLE
@@ -20,7 +20,7 @@ There are a total of 12 familiarization events for each infant that vary across 
 
 [^procedure-1]: Participating labs are STRONGLY ENCOURAGED to use an infant-controlled design, if possible. See @sec-famphase for more info.
 
-1.  ***Infant-controlled design* (STRONGLY PREFERRED)**, in which the familiarization phase of each trial lasts until the infant accumulates the target familiarization looking time *(5s, 10s, or 15s)* as determined by an experimenter key press or eye-tracker automated gaze detection, OR until the max trial duration *(2x target familiarlization time)* is reached.
+1.  ***Infant-controlled design*** **(STRONGLY PREFERRED)**, in which the familiarization phase of each trial lasts until the infant accumulates the target familiarization looking time *(5s, 10s, or 15s)* as determined by an experimenter key press or eye-tracker automated gaze detection, OR until the max trial duration *(2x target familiarlization time)* is reached.
 2.  ***Fixed-length design***, in which the duration of the familiarization phase is pre-established *(5s, 10s, or 15s)* regardless of infant looking time.
 
 In both versions, the duration of each test period is fixed at 5s (10s total per trial).
@@ -69,7 +69,6 @@ The **second test period** is identical to the first with the exception that the
 
 Following the conclusion of the second test period, the Pre-Trial Attention-Getter (`laughing baby`) re-appears on the screen until the initiation of the the next trial.
 
-------------------------------------------------------------------------
 
 ## Trial Orders {#sec-orders}
 

@@ -1,4 +1,4 @@
-# Participants and recruitment {#sec-participants}
+# {{< fa baby title="baby">}} Participants and recruitment {#sec-participants}
 
 ## Sample size
 
@@ -35,6 +35,7 @@ You can use an online tool such as this <a href="https://www.calculator.net/age-
 
 ::: {.callout-note title="note"}
 ### MB5 is inclusive by default
+
 Infants with other characteristics that are commonly used as exclusion criteria in developmental studies (e.g., hearing impairment, premature birth, bilingual, etc.) can be included in the sample.
 
 > Note that the inclusion criteria for MB5 are much more inclusive than previous ManyBabies projects and typical in-lab studies.

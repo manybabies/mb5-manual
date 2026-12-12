@@ -1,4 +1,4 @@
-# Running the experiment {#sec-running .unnumbered}
+# {{< fa person-running title="person running">}} Running the experiment {#sec-running .unnumbered}
 
 This section explains the experimental method in detail. Please follow the instructions as closely as possible, and report any deviations from the protocol using the {{< var link.issue >}}.
 
@@ -9,9 +9,9 @@ This section explains the experimental method in detail. Please follow the instr
 <br>
 
 ::: {.callout-note title="important"}
-**🚫 <u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed this process and received a "Green-Light" from the {{< var project.number >}} Project Leads! 🚫**
+**REMINDER:**
 
-**Check the {{< var link.tracker >}} to view your lab's status.**
+##### {{< fa ban size=xl title="ban">}} <u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed this process and received a "Green-Light" from the Project Leads! {.unnumbered}
 
-#### DO NOT begin testing unless your lab's status is <code style="background-color:#9BE095; color:black; border-radius: 20px">Green-Light for data collection</code>
+> **Check the** {{< var link.tracker >}} **to view your lab's status. DO NOT begin testing unless your lab's status is** <code style="background-color:#9BE095; color:black; border-radius: 20px">Green-Light for data collection</code>
 :::

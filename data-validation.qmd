@@ -1,4 +1,4 @@
-# Data validation {#sec-validation}
+# {{< fa circle-check title="checkmark">}} Pilot data validation {#sec-validation}
 
 In order to confirm that all labs have implemented the experiment correctly and in a way that will produce analyzable data, we ask each lab to submit pilot data[^data-validation-1] as part of the Green-Lighting process.
 
@@ -14,19 +14,19 @@ All labs, regardless of data collection apparatus or procedure, will need to upl
 The templates for each file, along with the MB5 Data Dictionary, are available at the link below:
 
 ::: {.callout-note title="resource"}
-### [MB5 Data Dictionary and Templates](#sec-datatemplates)
+### {{< fa table title="data table">}} [MB5 Data Dictionary and Templates](#sec-datatemplates)
 
 > Please refer to @sec-datatemplates for more information about about data formatting and to view/download the MB5 Data Dictionary and Templates
 :::
 
-## <i class="fas fa-video"></i> Labs NOT using Eye Trackers
+## {{< fa video title="video camera">}} Labs NOT using Eye Trackers
 
 In order to fill out the `Trial Data` template, labs not using eye trackers will need to manually code looking time for a pilot participant. As a reminder, the pilot participant can be anyone[^data-validation-2], it does not need to be a baby!
 
 [^data-validation-2]: see previous note
 
 ::: {.callout-note title="resource"}
-### [Offline coding instructions and resources](#sec-offlinecoding)
+### {{< fa laptop-code title="coding">}} [Offline coding instructions and resources](#sec-offlinecoding)
 :::
 
 In addition to the `Participant Data` and `Trial Data` files listed above, labs are also asked to submit:
@@ -34,14 +34,13 @@ In addition to the `Participant Data` and `Trial Data` files listed above, labs 
 -   a **raw output file** from PsychoPy (or whatever stimulus-presentation software your lab uses). This file should include stimulus and timing info for trials and key presses.
 -   a **raw output file** from ELAN (or whatever offline-coding softare your lab uses). This file should contain timing info for looks to the stimuli.
 
-## <i class="fas fa-crosshairs"></i> Labs using Eye Trackers
+## {{< fa crosshairs title="crosshairs (eye tracker coordinates)">}} Labs using Eye Trackers
 
 In addition to the `Participant Data` and `Trial Data` files listed above, labs are also asked to submit:
 
 -   a **raw gaze data file**. This file (or files) should consist of 1 row per sampling period, with each row marked by `participant_id`, `trial_num`, and sample-level variables including `x_gaze`, `y_gaze`, and `pupil_diameter`.[^data-validation-3]
 
 [^data-validation-3]: Your eye tracker might use different variable names, but it is important that this information is all captured/reported in some way!
-
 
 ## <i class="fas fa-circle-check"></i> Validate your pilot data
 
@@ -55,7 +54,7 @@ The validator checks data files against our templates to ensure that all require
 -   `test_1_looking_time_novel` should be an integer between 0 and 5000 (looking time in ms)
 
 ::: {.callout-note title="resource"}
-### {{< var link.validator >}}
+### {{< fa circle-check title="checkmark">}} {{< var link.validator >}}
 
 > Refer to the manual linked on the validator page for complete instructions.
 :::
@@ -64,12 +63,12 @@ The validator checks data files against our templates to ensure that all require
 ![Please ensure that both files pass validation! After you upload a file to the validator, you'll see this box in the "Validation Results" pane. The "Error Summary" should read "<i class="fas fa-check"></i> No issues found." If there are issues listed, please fix any errors and re-upload your file to the validator until no issues remain.](images/validator.png){#fig-validator}
 :::
 
-## Uploading validated pilot data {#pilot-upload}
+## {{< fa cloud-arrow-up title="upload">}} Uploading validated pilot data {#pilot-upload}
 
 Please submit your lab's validated pilot data using the {{< var link.greenlight >}}.
 
 ::: {.callout-note title="form"}
-### {{< var link.greenlight >}}
+### {{< fa pen-to-square title="form">}} {{< var link.greenlight >}}
 
 > Naming convention: `mb5_labID_pilot-participant-data.pdf`; `mb5_labID_pilot-trial-data.pdf`
 

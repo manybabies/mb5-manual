@@ -1,12 +1,10 @@
-# Walkthrough videos {#sec-walkthrough}
+# {{< fa clapperboard title="movie clapperboard">}} Walkthrough videos {#sec-walkthrough}
 
 ::: {.callout-note title="important"}
-### Please WAIT to finalize/submit your walkthrough video until we have shared experiment files and you have set up the experiment in your lab.
+### {{< fa hand title="hand">}} Please WAIT to upload your walkthrough video until you have set up the experiment in your lab.
 
-We want to see how the experiment is displayed as an infant participant would see it. Thanks for your patience!
+We want to see how the experiment is displayed as an infant participant would see it.
 :::
-
-> Note: These instructions were adapted slightly from the MB1 & MB3 walkthrough instructions
 
 Once the experiment is set up and people involved in data collection are trained, and BEFORE beginning data collection, we ask that you document how you run the {{< var project.number >}} study in your lab by creating a "Walkthrough" video.[^walkthrough-1]
 
@@ -20,9 +18,9 @@ Once the experiment is set up and people involved in data collection are trained
 
 The purpose of walkthrough videos is three-fold:
 
-1.  The videos will help project leads ensure that your lab is implementing the study according to the guidelines and maximize the probability of your lab collecting usable data.
-2.  Given the ManyBabies Consortium’s commitment to Open Science, we would like to have a full and accurate record of how the study was implemented in each laboratory.
-3.  One of the goals of ManyBabies is to study how methodological variation affects experimental outcomes in infant research. This video record may be used for analyses examining whether laboratories with different characteristics and procedures (e.g., larger or smaller test booths, white or black walls) differ in the effect size obtained in ManyBabies projects.
+1.  The videos will help project leads ensure that your lab is **implementing the study according to the guidelines** and maximize the probability of your lab collecting usable data.
+2.  Given the ManyBabies Consortium’s commitment to Open Science, we would like to have a **full and accurate record** of how the study was implemented in each laboratory.
+3.  One of the goals of ManyBabies is to study how **methodological variation** affects experimental outcomes in infant research. This video record may be used for analyses examining whether laboratories with different characteristics and procedures (e.g., larger or smaller test booths, white or black walls) differ in the effect size obtained in ManyBabies projects.
 
 ## Method
 
@@ -31,7 +29,7 @@ There are two possibilities to create a video documenting your process:
 -   Filming a pilot session with a real-life human participant[^walkthrough-2] and their parent (with parental consent and permission from your local ethics board). **Please make sure you have consent to share this video publicly!!**
 -   Asking a colleague or lab member to "play" parent and using a dummy (e.g., a doll or stuffed animal) as a baby stand-in.
 
-[^walkthrough-2]: In other words, a baby
+[^walkthrough-2]: In other words, a baby.
 
 ## Consent
 
@@ -48,7 +46,7 @@ Please verify that your walkthrough video shows the relevant parts of the appoin
 > Note: It is not necessary to narrate your video (you can if you want); a silent observer is sufficient, but be sure to cover all details requested below. If your lab language is not English, we might add subtitles later on.
 
 ::: {.callout-note title="resource"}
-### [MB5 Walkthrough Checklist](https://drive.google.com/file/d/1xu_6jjDyJdKkkfYNzbpjNnfflvX76YFU/view?usp=sharing){target="_blank"} {.unnumbered}
+### {{< fa list-check title="checklist">}} [MB5 Walkthrough Checklist](https://drive.google.com/file/d/1xu_6jjDyJdKkkfYNzbpjNnfflvX76YFU/view?usp=sharing){target="_blank"} {.unnumbered}
 
 > Download the checklist as a PDF
 :::
@@ -116,14 +114,14 @@ Please verify that your walkthrough video shows the relevant parts of the appoin
 
 [^walkthrough-6]: Scroll to the right to find the "Walkthrough vid" column for direct links to lab walkthroughs
 
-## Uploading walkthrough video
+## {{< fa cloud-arrow-up title="upload">}} Uploading walkthrough video
 
 Share your walkthrough video with Project Leads using the MB5 Green-Lighting Form.
 
 > *NOTE:* Video files are too large for us to collect via form, so **you will be asked to provide a link to where we can access and download your video** (e.g., *google drive*, *dropbox*, etc.). If you do not have access to cloud storage, {{< var email.emailus >}} and we will provide an upload location.
 
 ::: {.callout-note title="form"}
-### {{< var link.greenlight >}}
+### {{< fa pen-to-square title="form">}} {{< var link.greenlight >}}
 
 > Naming convention: `mb5_labID_walkthrough.pdf`
 

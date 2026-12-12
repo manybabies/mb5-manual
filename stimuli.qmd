@@ -1,4 +1,4 @@
-# Stimuli {#sec-stimuli}
+# {{< fa shapes title="shapes">}} Stimuli {#sec-stimuli}
 
 ## Overview
 
@@ -17,7 +17,7 @@ We created 12 unique ManyFribbles and 12 unique ManyFractals. Within each stimul
 <!-- Table of example stimuli for each condition -->
 
 |   | Low complexity | High complexity |
-|-------------------|:-------------------------:|:-------------------------:|
+|--------------------|:------------------------:|:------------------------:|
 | **ManyFribbles** | <img src="images/fribble-low.png" height="200"/></img> | <img src="images/fribble-high.png" height="200"/></img> |
 | **ManyFractals** | <img src="images/fractal-low.png" height="200"/></img> | <img src="images/fractal-high.png" height="200"/></img> |
 
@@ -48,8 +48,8 @@ ADD MORE INFO ABOUT FRACTAL GENERATION
 -   **Between Trials:** Please use the provided `laughing baby` stimulus to re-center babies between each trial (i.e., before familiarization begins). If your lab uses a different attention-getting stimulus that you feel is more appropriate for your community, please check with us.
 -   **Within Trial:** Please use the `Hoehle circle with chimes` stimulus to re-center babies within each trial (i.e., between familiarization and test and between test phases 1 and 2).
 
-## MB5 Stimulus Directory
+## {{< fa shapes title="shapes">}} MB5 Stimulus Directory
 
 ::: {.callout-note title="resource"}
-[**MB5 Stimulus Directory**]({{< var url.stimuli >}}){target="_blank"}
+### {{< fa shapes title="shapes">}} [**MB5 Stimulus Directory**]({{< var url.stimuli >}}){target="_blank"}
 :::

@@ -1,4 +1,4 @@
-# Green-Lighting process overview {#sec-greenlight}
+# {{< fa regular thumbs-up title="thumbs up">}} Green-Lighting process overview {#sec-greenlight}
 
 All labs must complete a series of preparation steps, referred to by ManyBabies as the **"Green-Lighting" process**, before collecting data for any MB project. These steps are outlined in the [{{< var project.number >}} lab participation overview](#sec-laboverview) and explained in detail throughout the following sections of this manual, but in essence this involves:
 
@@ -9,13 +9,13 @@ All labs must complete a series of preparation steps, referred to by ManyBabies 
 -   **filling out the MB5 Pre-Test form** to provide lab-level testing info
 
 ::: {.callout-note title="important"}
-##### <i class="fas fa-list"></i> **We will not review your lab's materials until all of the steps outlined in this section have been completed.**
+##### {{< fa spinner title="pending spinner">}} **We will not review your lab's materials until all of the steps outlined in this section have been completed.**
 
 > **See @sec-requestgreenlight for more information on how to officially request a Green-Light.**
 :::
 
 ::: {.callout-note title="important"}
-##### <i class="fas fa-ban"></i> **<u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed this process and received a "Green-Light" from the {{< var project.number >}} Project Leads!** {.unnumbered}
+##### {{< fa ban size=xl title="ban">}} <u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed this process and received a "Green-Light" from the Project Leads! {.unnumbered}
 
 > **Check the** {{< var link.tracker >}} **to view your lab's status. DO NOT begin testing unless your lab's status is** <code style="background-color:#9BE095; color:black; border-radius: 20px">Green-Light for data collection</code>
 :::

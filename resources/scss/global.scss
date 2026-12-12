@@ -2,8 +2,11 @@
 @use 'tufte-fonts';
 @use 'solarized';
 
-@import '../fonts/fontawesome/scss/fontawesome';
-@import '../fonts/fontawesome/scss/solid';
+@use '../fonts/fontawesome/scss/variables' as fa with (
+  $font-path: 'resources/fonts/fontawesome/webfonts'
+);
+@use '../fonts/fontawesome/scss/fontawesome';
+@use '../fonts/fontawesome/scss/solid';
 
 /*-- scss:defaults --*/
 $grid-body-width: 900px !default;
@@ -50,15 +53,15 @@ h1.title {
 }
 
 $boxes: (
-	'important'              var(--red)     $fa-var-circle-exclamation,
-	'resource'               var(--blue)    $fa-var-link,
-	'information'            var(--violet)   $fa-var-circle-info,
-	'caution'                var(--orange)  $fa-var-triangle-exclamation,
-	'code'                   var(--base0)   $fa-var-code,
-	'email'                  var(--magenta)   $fa-var-envelope,
-	'note'                   var(--cyan)    $fa-var-pencil,
-	'form'                   var(--green)  $fa-var-pen-to-square,
-	'readings'               var(--yellow) $fa-var-book,
+	'important'              var(--red)     fa.$var-circle-exclamation,
+	'resource'               var(--blue)    fa.$var-link,
+	'information'            var(--violet)   fa.$var-circle-info,
+	'caution'                var(--orange)  fa.$var-triangle-exclamation,
+	'code'                   var(--base0)   fa.$var-code,
+	'email'                  var(--magenta)   fa.$var-envelope,
+	'note'                   var(--cyan)    fa.$var-pencil,
+	'form'                   var(--green)  fa.$var-pen-to-square,
+	'readings'               var(--yellow) fa.$var-book,
 );
 
 @each $name, $color, $icon in $boxes {
@@ -67,12 +70,12 @@ $boxes: (
 		border-radius: 8px;
 
 		.callout-toggle {
-			@include fa-icon-solid($fa-var-angles-down);
+			@include solid.icon(fa.$var-angles-down);
 			font-size: larger;
 		}
 
 		.callout-icon {
-			@include fa-icon-solid($icon);
+			@include solid.icon($icon);
 			font-size: larger;
 			padding-right: 0.3em;
 

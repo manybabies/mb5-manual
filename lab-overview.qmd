@@ -1,4 +1,4 @@
-# Lab participation overview {#sec-laboverview}
+# {{< fa compass title="compass">}} Lab participation overview {#sec-laboverview}
 
 ::: {.callout-note title="note"}
 These are the steps that every data-collecting lab must follow to participate in {{< var project.number >}}. This is just an OVERVIEW of the process. More detail for each step is available in the linked sections.
@@ -25,7 +25,7 @@ These are the steps that every data-collecting lab must follow to participate in
 * Fill out the {{< var link.pretest >}} to provide final testing information and let Project Leads know that you are ready for “Green-Lighting”
 
 ::: {.callout-note title="important"}
-# WAIT! {.unnumbered}
+# {{< fa hand title="hand">}} WAIT! {.unnumbered}
 ### DO NOT BEGIN DATA COLLECTION (other than piloting) until your lab has been explicitly given the “Green-Light” to do so by the Project Leads. 
 
 **Data collected prior to "Green-Lighting" WILL NOT be included in analyses.**
