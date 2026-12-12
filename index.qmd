@@ -16,10 +16,12 @@ Thank you for contributing to {{< var link.projectwebsite >}}, a project of {{< 
 ##### {{< fa brands pagelines title="leaves on a vine">}} **This lab manual is a living document**
 
 Please refer to this online version of the manual (rather than printing or saving a PDF) to get the most up-to-date information about the project. You can see when the manual was last updated via the "Published" date above.
+:::
 
-**PLEASE REVIEW ALL OF THE MATERIAL IN THIS MANUAL CAREFULLY BEFORE DOING ANYTHING ELSE!**
+::: {.callout-note title="important"}
+##### **PLEASE REVIEW ALL OF THE MATERIAL IN THIS MANUAL CAREFULLY BEFORE DOING ANYTHING ELSE!**
 
-{{< fa ban size=xl title="ban symbol" >}} <u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed the steps outlined in this manual and your lab has received a "Green-Light" from the {{< var project.number >}} Project Leads!
+##### {{< fa ban size=xl title="ban symbol" >}} **<u>DO NOT</u> collect experimental data for {{< var project.number >}} until your lab has completed the steps outlined in this manual and your lab has received a "Green-Light" from the {{< var project.number >}} Project Leads!**
 :::
 
 ::: {.callout-note title="note"}
