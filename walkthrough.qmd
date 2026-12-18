@@ -46,7 +46,7 @@ Please verify that your walkthrough video shows the relevant parts of the appoin
 > Note: It is not necessary to narrate your video (you can if you want); a silent observer is sufficient, but be sure to cover all details requested below. If your lab language is not English, we might add subtitles later on.
 
 ::: {.callout-note title="resource"}
-### {{< fa list-check title="checklist">}} [MB5 Walkthrough Checklist](https://drive.google.com/file/d/1xu_6jjDyJdKkkfYNzbpjNnfflvX76YFU/view?usp=sharing){target="_blank"} {.unnumbered}
+### {{< fa list-check title="checklist">}} [MB5 Walkthrough Checklist](https://docs.google.com/document/d/1NqUI8XAcpyPrZr0gPBqijO2eq9WEUSAuTAnSrhiAwYM/edit?usp=sharing){target="_blank"} {.unnumbered}
 
 > Download the checklist as a PDF
 :::
@@ -83,8 +83,11 @@ Please verify that your walkthrough video shows the relevant parts of the appoin
 -   [ ] What the experiment looks like from the baby’s point of view. Please include at least one full trial (familiarization plus test) from each stimulus set (fribbles and fractals).
 -   [ ] What the experiment looks like from the experimenter’s point of view. How is the experimenter "masked" to trial type during testing (e.g., PsychoPy view with colored squares for trial phase; post-it over screen blocking stimulus)?
 -   [ ] How the experimenter sees the baby during the experiment (e.g., a video feed on a monitor with the experimental software or a separate monitor).
--   [ ] *If live-coding takes place:* examples of what counts as a look/no look and/or videotape someone doing the coding together with the infant looks.
--   [ ] *If eye tracking:* the calibration process.
+-   [ ] How the experimenter triggers different events during the experiment (e.g., advancing past attention getters)
+-   [ ] **If not using an eye tracker (infant-controlled design):** examples of what counts as a look/no look and how this is coded live.
+    -   For this part, please have a person (e.g., an RA or other member of the lab) pose as the participant and ask them to look at and away from the objects on the screen (during both familiarization and test phases), and show us what this looks like from the experimenter's point-of-view while they are coding looks/no looks.
+
+-   [ ] **If eye tracking:** the calibration process.
 
 ### Questionnaires
 
