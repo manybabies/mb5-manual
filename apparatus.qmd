@@ -36,19 +36,18 @@ Stimlui will be presented on the screen according to the specifications in @sec-
 To maximize accuracy, we encourage labs to use one of the following supported hardware/software options to run the experiment:
 
 ::: {.callout-note title="resource"}
-### {{< fa crosshairs title="eye tracker crosshairs">}} **Eye tracking (Eyelink):** Experiment Builder
+### {{< fa crosshairs title="eye tracker crosshairs">}} **Eye tracking (EyeLink):** <a href="https://drive.google.com/drive/folders/1OAwuQiOUo6TQ4B_xOzPoBKyCY6stvoRo?usp=drive_link" target="_blank">Experiment Builder</a> <i>(<a href="https://docs.google.com/document/d/16LwtH-Q1rCqTi96LUHyxH3WRqbOLC-j2IactqtOBOPk/edit?usp=drive_link" target="_blank">manual</a>)</i>
 
-> \[IN DEVELOPMENT, est. release date: December 2026\]
 :::
 
 ::: {.callout-note title="resource"}
 ### {{< fa crosshairs title="eye tracker crosshairs">}} **Eye tracking (Tobii):** PsychoPy
 
-> \[IN DEVELOPMENT, est. release date: December 2026\]
+> \[IN DEVELOPMENT, est. release date: January 2027\]
 :::
 
 ::: {.callout-note title="resource"}
-### {{< fa video title="video camera">}}  **Non-eye tracking:** <a href="https://drive.google.com/drive/folders/18MByu_o8v1WKOEly_snZJlt8-Ip8xtYG?usp=drive_link" target="_blank">PsychoPy Coder</a> <i>(<a href="https://docs.google.com/document/d/1nxaWc40bQQCJFkOsAn3B-46irecrmignpF-HhiVqKWM/edit?usp=drive_link" target="_blank">manual</a>)</i>
+### {{< fa video title="video camera">}} **Non-eye tracking:** <a href="https://drive.google.com/drive/folders/18MByu_o8v1WKOEly_snZJlt8-Ip8xtYG?usp=drive_link" target="_blank">PsychoPy Coder</a> <i>(<a href="https://docs.google.com/document/d/1nxaWc40bQQCJFkOsAn3B-46irecrmignpF-HhiVqKWM/edit?usp=drive_link" target="_blank">manual</a>)</i>
 :::
 
 Click on the software option you would like to use to access experiment and set-up order files. Let us know as soon as possible if you plan to use an alternative experiment program version not listed above.
